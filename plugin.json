@@ -1,7 +1,7 @@
 {
 	"name": "DarkCore",
 	"author": "DevDokus",
-	"version": "2.0.0",
+	"version": "2.1.0",
 	"minVersion": "1.131.7",
 	"supportedVersion": "1.131.7",
 	"basePackage": "eu.darkbot.popcorn.def",
@@ -13,6 +13,6 @@
 		"eu.darkbot.popcorn.def.UserAgentUpdater",
 		"eu.darkbot.popcorn.def.SampleModule"
 	],
-	"download": "https://github.com/darkbot-reloaded/DefaultPlugin/releases/download/v2.0.0/DefaultPlugin.jar",
+	"download": "https://github.com/DevDokus/DarkCore/releases/download/v2.1.0/DarkCore.jar",
 	"update": "https://raw.githubusercontent.com/DevDokus/DarkCore/refs/heads/main/plugin.json"
 }
